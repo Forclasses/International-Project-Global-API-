@@ -6,7 +6,7 @@ Christopher Edward Bruce
 
 Alexander Felix Kirsten
 
-Arif Emre Guezel
+Arif Emre Güzel
 
 Name: WetterPlan
 Explaination:
@@ -14,7 +14,7 @@ WetterPlan is a command-line weather planning prototype that fetches real-time h
 temperature-unit conversion along with activity and clothing recommendations.
 
 Make sure all four Python modules are in the same project directory:
-- `main.py` – Entry point, user input validation, cooldown handling, JSON export, and built in `assert` tests.
+- `main.py` – Entry point, user input validation, cooldown handling, JSON export, and built in `assert` tests. 
 - `weather_api.py` – Location search (Open-Meteo Geocoding API) and hourly forecast retrieval/parsing (Open-Meteo Forecast API).
 - `weather_display.py` – Temperature conversion (`C`/`F`) and formatted hourly terminal table display.
 - `recommendation.py` – Weather-based activity and clothing suggestions.
@@ -45,3 +45,12 @@ Testing and Usage
 Other:
 - No API Keys Required: Uses the free Open-Meteo API over HTTPS; no accounts, passwords, or API keys are needed or stored.
 - Rate-Limit Cooldown: Searching more than 5 cities in a single session triggers a 10-second cooldown to prevent excessive API requests.
+
+Who did what:
+Christopher Edward Bruce: main.py and weather_dispay.py
+Alexander Felix Kirsten: weather_api.py
+Arif Emre Güzel: recommendation.py
+
+AI used:
+Google Gemini - Christopher used for helping with weather display and main
+
