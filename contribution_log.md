@@ -180,3 +180,29 @@ This file tracks individual contributions, time spent, and links to verified rep
   * 
 * **Artifact / Commit Links:**
   * https://github.com/Forclasses/International-Project-Global-API-/blob/Testing-weather-API-output/scriptweatherlocationalex(updated.26.11).py
+
+---
+
+  ## Week 7
+### 👤 Christopher Edward Bruce
+* **Time Spent:** 
+* **Tasks Completed:**
+  *  
+  * 
+* **Artifact / Commit Links:**
+  * 
+
+### 👤 Arif Emre Güzel
+* **Time Spent:** 
+* **Tasks Completed:**
+  * 
+* **Artifact / Commit Links:**
+  * 
+
+### 👤 Alexander Felix Kirsten
+* **Time Spent:** 3 hours 30 minutes
+* **Tasks Completed:**
+  * Wrote the report for D5
+  * discussed the divison of tasks
+* **Artifact / Commit Links:**
+  * 
