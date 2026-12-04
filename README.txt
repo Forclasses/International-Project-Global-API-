@@ -53,4 +53,5 @@ Arif Emre Güzel: recommendation.py
 
 AI used:
 Google Gemini - Christopher used for helping with weather display and main
-
+Chatgpt - Arif Emre Güzel  used for recommendation
+Google gemini pro - Alexander Felix Kirsten used for helping with weather_api
