@@ -75,12 +75,13 @@ This file tracks individual contributions, time spent, and links to verified rep
   * Meeting kinda notes: https://github.com/Forclasses/International-Project-Global-API-/issues/3
 
 ### 👤 Arif Emre Güzel
-* **Time Spent:** 
+* **Time Spent:** 2 Hours
 * **Tasks Completed:**
-  * 
-  * 
+  * Meeting with the team
+  * Deciding what to do
+  * Optimizing the code
 * **Artifact / Commit Links:**
-  * [Paste GitHub commit URL or file link here]
+  * 
 
 ### 👤 Alexander Felix Kirsten
 * **Time Spent:** 1 hour
@@ -103,10 +104,10 @@ This file tracks individual contributions, time spent, and links to verified rep
   * See blackboard for submission
 
 ### 👤 Arif Emre Güzel
-* **Time Spent:** 
+* **Time Spent:** 3
 * **Tasks Completed:**
-  * 
-  * 
+  * Meeting with team x2,
+  * Assigning next objectives and work
 * **Artifact / Commit Links:**
   * [Paste GitHub commit URL or file link here]
 
@@ -131,12 +132,12 @@ This file tracks individual contributions, time spent, and links to verified rep
 
 
 ### 👤 Arif Emre Güzel
-* **Time Spent:** 
+* **Time Spent:** 3 hours
 * **Tasks Completed:**
-  * 
-  * 
+  * Recommendation module completed
+  * Meeting with a team
 * **Artifact / Commit Links:**
-  * [Paste GitHub commit URL or file link here]
+  * https://github.com/Forclasses/International-Project-Global-API-/blob/main/recommendation.py
 
 ### 👤 Alexander Felix Kirsten
 * **Time Spent:** 3 hours
@@ -165,12 +166,12 @@ This file tracks individual contributions, time spent, and links to verified rep
 
 
 ### 👤 Arif Emre Güzel
-* **Time Spent:** 
+* **Time Spent:** 3 hours
 * **Tasks Completed:**
-  * 
-  * 
+  * Discussed the outcomes of our code
+  * Put the files together for upload
 * **Artifact / Commit Links:**
-  * [Paste GitHub commit URL or file link here]
+  * Uploaded files for D4
 
 ### 👤 Alexander Felix Kirsten
 * **Time Spent:** 3 hours
