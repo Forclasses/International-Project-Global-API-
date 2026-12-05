@@ -193,9 +193,9 @@ This file tracks individual contributions, time spent, and links to verified rep
   * am on mobile.. can't link yet
 
 ### 👤 Arif Emre Güzel
-* **Time Spent:** 
+* **Time Spent:** 3 hours
 * **Tasks Completed:**
-  * 
+  * Writing reports and Individual recflections for D5
 * **Artifact / Commit Links:**
   * 
 
