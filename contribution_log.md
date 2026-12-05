@@ -183,14 +183,16 @@ This file tracks individual contributions, time spent, and links to verified rep
 
 ---
 
-  ## Week 7
+## Week 7
 ### 👤 Christopher Edward Bruce
-* **Time Spent:** 1 hour
+* **Time Spent:** 4 hour
 * **Tasks Completed:**
   *  Adjusted ReadMe to comply with D5
-  * 
+  *  Did individual and peer reviews
+  *  Also had short meeting
 * **Artifact / Commit Links:**
-  * am on mobile.. can't link yet
+  * See github
+  * See blackboard
 
 ### 👤 Arif Emre Güzel
 * **Time Spent:** 3 hours
