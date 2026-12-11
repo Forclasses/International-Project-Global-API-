@@ -208,3 +208,29 @@ This file tracks individual contributions, time spent, and links to verified rep
   * discussed the divison of tasks
 * **Artifact / Commit Links:**
   * 
+---
+
+## Week 8
+### 👤 Christopher Edward Bruce
+* **Time Spent:** 5 hours ish
+* **Tasks Completed:**
+  * Long meeting
+  * Made presention slides
+  * Adjusted presention slides
+* **Artifact / Commit Links:**
+  * See blackboard
+
+### 👤 Arif Emre Güzel
+* **Time Spent:** 
+* **Tasks Completed:**
+  * 
+* **Artifact / Commit Links:**
+  * 
+
+### 👤 Alexander Felix Kirsten
+* **Time Spent:** 
+* **Tasks Completed:**
+  * 
+  * 
+* **Artifact / Commit Links:**
+  * 
