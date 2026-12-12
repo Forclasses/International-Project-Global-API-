@@ -215,8 +215,8 @@ This file tracks individual contributions, time spent, and links to verified rep
 * **Time Spent:** 5 hours ish
 * **Tasks Completed:**
   * Long meeting
-  * Made presention slides
-  * Adjusted presention slides
+  * Made presentation slides
+  * Adjusted presentation slides
 * **Artifact / Commit Links:**
   * See blackboard
 
